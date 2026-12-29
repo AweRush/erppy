@@ -1,0 +1,9 @@
+node_modules/
+build/
+dist/
+
+# Data files created in the project root by `npm run dev`
+/timesheet-*.csv
+/nwas.json
+/settings.json
+*.tmp

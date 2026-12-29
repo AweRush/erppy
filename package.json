@@ -1,0 +1,30 @@
+{
+  "name": "erp-timesheet",
+  "productName": "ERP Timesheet",
+  "version": "0.1.0",
+  "description": "Portable Windows timesheet app",
+  "author": "ERP Timesheet",
+  "private": true,
+  "main": "build/electron/main.cjs",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "npm run typecheck && vite build && node scripts/build-electron.mjs",
+    "build:exe": "npm run build && node scripts/package-exe.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "5.9",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,20 @@
+appId: local.erp-timesheet
+productName: ERP Timesheet
+directories:
+  output: build/package
+files:
+  - build/electron/**
+  - build/renderer/**
+  - package.json
+npmRebuild: false
+publish: null
+win:
+  target:
+    - target: portable
+      arch: [x64]
+  # The app itself never asks for elevation.
+  requestedExecutionLevel: asInvoker
+portable:
+  # The launcher that unpacks and starts the app runs as the current user too.
+  requestExecutionLevel: user
+  artifactName: ERP-Timesheet-${version}-portable.exe
